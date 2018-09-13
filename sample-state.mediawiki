@@ -5,14 +5,12 @@
         id: 1,
         title: "Mellow Morning",
         authorId: 11,
-        imageUrl: 'https://i.scdn.co/image/924ed453c9e3b9cc5d0b2a9a3830b02f56e2a086', 
         songsId: [8,13]
       },
       2: {
         id: 2,
-        body: "Songs to Sing in the Shower",
+        title: "Songs to Sing in the Shower",
         authorId: 25,
-        imageUrl: 'https://i.scdn.co/image/3b7e8199da16b8d83cd2323a3abd8b700248aea8'
         songsId: [2,18,21]
       },
     },
